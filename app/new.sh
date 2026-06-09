@@ -1,0 +1,1 @@
+./gradlew app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.example.myapplication.ShopeeFoodTest
